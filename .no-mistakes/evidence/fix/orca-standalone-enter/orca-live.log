@@ -1,0 +1,40 @@
+Orca CLI 1.4.312
+terminal: term_e5450580-80c4-491d-9171-85e94eae5ca6
++++ orca terminal send --terminal term_e5450580-80c4-491d-9171-85e94eae5ca6 --text '. ./launch.sh' --json
+Control: orca terminal send --terminal <same handle> --text "" --enter --json
+legacy send rc=1 {
+  "id": "local",
+  "ok": false,
+  "error": {
+    "code": "invalid_argument",
+    "message": "Missing value for --text"
+  },
+  "_meta": {
+    "runtimeId": null
+  }
+}
+launch still pending
++++ orca terminal send --terminal term_e5450580-80c4-491d-9171-85e94eae5ca6 --enter --json
+++++ orca terminal send --terminal term_e5450580-80c4-491d-9171-85e94eae5ca6 --text 'hello captain' --json
+++++ orca terminal send --terminal term_e5450580-80c4-491d-9171-85e94eae5ca6 --enter --json
++++++ state=pending
++++ state=pending
+++++ orca terminal send --terminal term_e5450580-80c4-491d-9171-85e94eae5ca6 --enter --json
++++++ state=empty
++++ state=empty
+composer: empty
+Reading a line and confirmation
+hello captain
+╭─────────────────╮
+│ > hello captain │
+╰─────────────────╯
+
+╭─────────────────╮
+│ >               │
+╰─────────────────╯
+input events:
+launched
+first:<hello captain>
+second:<>
+      "ptyKilled": true
+server exit: 0
